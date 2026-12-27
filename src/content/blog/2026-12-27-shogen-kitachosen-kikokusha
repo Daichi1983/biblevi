@@ -7,6 +7,7 @@ tags:
   - "一般社団法人「北朝鮮帰国者」の記憶を記録する会"
   - "集英社"
   - "北朝鮮"
+  - "歴史"
 ---
 
 import AmazonCard from "../../components/AmazonCard.astro";
